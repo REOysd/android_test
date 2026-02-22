@@ -13,3 +13,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# diff-visible marker
+# This block is intentionally added for git diff visibility.
